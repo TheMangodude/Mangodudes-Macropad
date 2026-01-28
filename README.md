@@ -18,10 +18,10 @@ My general purpose macropad with 6 keys, 2 backlight LEDs an OLED screen and a r
 
 ## BOM
 
-- 4x Cherry MX Switches
+- 6x Cherry MX Switches
 - 2x SK6812 MINI Leds
 - 1x XIAO RP2040
-- 4x Blank DSA Keycaps
+- 6x Blank DSA Keycaps
 - 4x M3x16 Bolt
 - 4x M3 Heatset
 - 1x EC11 Rotary encoder
