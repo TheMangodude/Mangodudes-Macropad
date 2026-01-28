@@ -1844,6 +1844,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 120.65) (xy 252.73 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02227e9f-4c13-4289-a4b2-da2a57f23642")
+	)
+	(wire
+		(pts
 			(xy 170.18 113.03) (xy 170.18 109.22)
 		)
 		(stroke
@@ -1891,16 +1901,6 @@
 			(type default)
 		)
 		(uuid "21041e00-7754-4ca2-ab9a-4c4a7e993c7d")
-	)
-	(wire
-		(pts
-			(xy 99.06 25.4) (xy 99.06 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "210e1dcb-3231-47fa-8873-c6f4cb199a8d")
 	)
 	(wire
 		(pts
@@ -1954,13 +1954,23 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 93.98) (xy 203.2 25.4)
+			(xy 252.73 120.65) (xy 252.73 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "31fb1ae1-763c-47bb-946e-df9012a74efc")
+		(uuid "329c575f-246d-47a1-9c3f-f7e3c27893d7")
+	)
+	(wire
+		(pts
+			(xy 271.78 93.98) (xy 271.78 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37e9af43-aa23-4581-89d3-de0a37eede0c")
 	)
 	(wire
 		(pts
@@ -2084,16 +2094,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 25.4) (xy 99.06 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ba304ec-9ef6-48c2-88ad-2b166e5421b9")
-	)
-	(wire
-		(pts
 			(xy 67.31 82.55) (xy 67.31 93.98)
 		)
 		(stroke
@@ -2161,16 +2161,6 @@
 			(type default)
 		)
 		(uuid "7a9be73e-6139-4325-830b-d880b2c558dd")
-	)
-	(wire
-		(pts
-			(xy 168.91 93.98) (xy 203.2 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c35a3f9-766b-401b-af25-4c99aa2c160a")
 	)
 	(wire
 		(pts
@@ -2391,6 +2381,16 @@
 			(type default)
 		)
 		(uuid "d92afbea-13c8-4a89-9403-37c30b3032a3")
+	)
+	(wire
+		(pts
+			(xy 168.91 93.98) (xy 271.78 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da251dfc-d536-4a5e-ac30-374c48cc072f")
 	)
 	(wire
 		(pts
@@ -2926,72 +2926,6 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 252.73 110.49 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "69cae765-bda5-466c-af24-f6fa511800a7")
-		(property "Reference" "#PWR01"
-			(at 252.73 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 252.73 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 252.73 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 252.73 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 252.73 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fb55d3c8-0966-4829-a4e7-6dd52dee0b1f")
-		)
-		(instances
-			(project ""
-				(path "/ed20545c-5b70-4bf1-89e4-0a9c8e9bb09f"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
 		(at 165.1 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3051,6 +2985,72 @@
 			(project ""
 				(path "/ed20545c-5b70-4bf1-89e4-0a9c8e9bb09f"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 99.06 35.56 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7ce33bc2-7b86-43a1-af57-a8d117e36bb3")
+		(property "Reference" "#PWR09"
+			(at 99.06 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 99.06 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 99.06 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "112209b7-a80f-4041-b7e3-b6118c4079dc")
+		)
+		(instances
+			(project ""
+				(path "/ed20545c-5b70-4bf1-89e4-0a9c8e9bb09f"
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
