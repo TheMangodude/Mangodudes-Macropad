@@ -2874,7 +2874,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "Hackclub Footprints:MX_SK6812MINI-E_REV"
 			(at 166.37 50.8 0)
 			(effects
 				(font
@@ -3217,7 +3217,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "Hackclub Footprints:MX_SK6812MINI-E_REV"
 			(at 137.16 50.8 0)
 			(effects
 				(font
@@ -3695,7 +3695,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Seeed Studio XIAO Series Library:XIAO-RP2040-DIP"
+		(property "Footprint" "Hackclub Footprints:XIAO-RP2040-DIP"
 			(at 151.638 113.538 0)
 			(effects
 				(font
